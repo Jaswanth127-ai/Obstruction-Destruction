@@ -1,0 +1,34 @@
+{
+  "saved_at": "2026-07-17",
+  "description": "Snapshot of obstruction + dog thresholds before auto-retuning on A-videos (without labels.csv).",
+  "obstruction": {
+    "occlusion_trigger": 0.70,
+    "occlusion_clear": 0.52,
+    "max_mean_edge_for_occlusion": 0.25,
+    "absolute_cover_edge": 0.03,
+    "edge_drop_ratio": 0.60,
+    "flat_cell_threshold": 0.02,
+    "min_flat_cell_ratio": 0.28,
+    "partial_min_raw": 0.45,
+    "mild_edge_drop_ratio": 0.88,
+    "flat_rise_ratio": 1.20,
+    "min_flat_for_textured": 0.20,
+    "textured_min_raw": 0.40,
+    "reference_diff_threshold": 12,
+    "min_change_ratio": 0.30,
+    "min_mean_diff": 14.0,
+    "warmup_frames": 15,
+    "trigger_frames": 3,
+    "clear_frames": 5
+  },
+  "dog_detector": {
+    "dog_detector_target_fps": 5.0,
+    "dog_conf_threshold": 0.35,
+    "dog_dilation_px": 24,
+    "dog_track_decay": 0.92,
+    "dog_track_min_confidence": 0.12,
+    "dog_track_grace_seconds": 3.0,
+    "dog_class_name": "dog",
+    "dog_detector_input_size": 320
+  }
+}

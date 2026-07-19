@@ -1,0 +1,12 @@
+opencv-python>=4.8,<5
+numpy>=1.23,<3
+torch>=2.0
+pandas>=2.0
+Pillow>=9.0
+pyyaml>=6.0
+tqdm>=4.64
+scipy>=1.9
+gitpython>=3.1.30
+matplotlib>=3.5
+seaborn>=0.12
+requests>=2.28

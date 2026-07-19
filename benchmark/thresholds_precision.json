@@ -1,0 +1,32 @@
+{
+  "saved_at": "2026-07-17",
+  "description": "Precision-biased thresholds (final): fewer false occlusion alerts; A11 dog-behind-box still detected. Old values in thresholds_baseline.json.",
+  "goal": "Higher precision / lower overconfidence. Underconfident but accurate preferred. A11-style occlusion is a valid positive.",
+  "obstruction": {
+    "occlusion_trigger": 0.70,
+    "occlusion_clear": 0.55,
+    "max_mean_edge_for_occlusion": 0.24,
+    "absolute_cover_edge": 0.03,
+    "edge_drop_ratio": 0.58,
+    "flat_cell_threshold": 0.02,
+    "min_flat_cell_ratio": 0.30,
+    "partial_min_raw": 0.48,
+    "mild_edge_drop_ratio": 0.85,
+    "flat_rise_ratio": 1.25,
+    "min_flat_for_textured": 0.22,
+    "textured_min_raw": 0.42,
+    "reference_diff_threshold": 12,
+    "min_change_ratio": 0.34,
+    "min_mean_diff": 16.5,
+    "warmup_frames": 15,
+    "trigger_frames": 4,
+    "clear_frames": 3
+  },
+  "eval_vs_previous_baseline_no_A1": {
+    "precision": "0.745 -> 0.819",
+    "recall": "0.851 -> 0.739",
+    "fpr": "0.089 -> 0.054",
+    "event_recall": "1.000 -> 1.000",
+    "f1": "0.795 -> 0.777"
+  }
+}

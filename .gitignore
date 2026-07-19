@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+dist/
+build/
+.venv/
+venv/
+obsenv/
+.env
+
+# Test / tooling
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Runtime artifacts
+debug_snapshots/
+*.log
+_clean_repush.py
+
+# IDE
+.idea/
+.vscode/
+*.swp
+.DS_Store
+
+# Large model weights / local checkpoints
+models/*.caffemodel
+!models/download_models.py
+!models/*.prototxt
+last.pt
+*.pt
+
+# Local videos / benchmark media (keep labels & scripts only)
+*.mp4
+*.avi
+*.mov
+Bench_marking dataset/
+debug_snapshots/
