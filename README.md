@@ -163,3 +163,4 @@ before trusting this in production. In particular:
   lightweight model; it can miss unusual poses or lighting. The sticky
   track mitigates the highest-risk case (dog very close to the camera) but
   depends on having caught at least one confident detection first.
+# Obstruction-Destruction
